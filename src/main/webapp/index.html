@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #74ebd5);
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        text-align: center;
+        color: rgb(0, 64, 128);
+        margin-top: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+    }
+
+    form {
+        background: #fff;
+        max-width: 400px;
+        margin: 30px auto;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    input[type="email"], input[type="password"], select {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    input[type="email"]:focus, input[type="password"]:focus, select:focus {
+        border-color: #5f9ea0;
+        outline: none;
+        box-shadow: 0 0 8px rgba(95,158,160,0.5);
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        background: #5f9ea0;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+        background: #4b8080;
+    }
+
+    p {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    a {
+        color: black;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+<h1 style="text-align: center;"> Welcome to Apartments Complaints</h1>
+<h2>Login Page</h2>
+<form action="login" method="post">
+
+<label>Email: </label>
+<input type="email" name = "email" placeholder="enter email"><br><br>
+<label>Password: </label>
+<input type="password" name="password" placeholder="enter password"><br><br>
+
+<label>Role: </label>
+    <select name="role" required>
+        <option value="" disabled selected>Select Role</option>
+        <option value="Resident">Resident</option>
+        <option value="Admin">Admin</option>
+    </select>
+    <br><br>
+<input type="submit" value="Login">
+</form>
+<p>Are you new User? <a href="signup.jsp">Signup</a></p>
+</body>
+</html>
