@@ -72,5 +72,3 @@ The **Smart Bank Management System** provides a secure **online banking platform
 - ✔ Easy money transfer, loan management, and banking services
 - ✔ Improved financial planning and transparency
 - ✔ Admin dashboard for transaction monitoring and fraud detection
-## 📄 License
-This project is licensed under the **MIT License**.
