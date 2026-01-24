@@ -1,74 +1,78 @@
-# 🏦 Smart Bank Management System
+# 🏢 Gated Community – Complaint Tracker Application
 
 ## 📍 Problem Statement
-Traditional banking systems require customers to visit physical branches for many routine services, resulting in inefficiency and time consumption.  
-The **Smart Bank Management System** provides a secure **online banking platform** where users can:
+Managing complaints in gated communities and apartment complexes is often inefficient. Complaints may get lost, delayed, or unresolved due to the lack of a centralized tracking system.  
 
-- 📝 Manage bank accounts  
-- 💸 Perform transactions  
-- 💳 Apply for loans  
+The **Complaint Tracker Application** provides a digital platform where residents can raise complaints, track their status, and receive timely updates from the apartment administration team.
 
 ---
 
 ## ✨ Features
 
-### 👨‍👩‍👧 Customer Functionalities
-- ✅ **User Registration & Login**  
-  Secure authentication with **Email OTP verification**.
+### 👨‍👩‍👧 Resident Functionalities
+- ✅ **Register & Login**  
+  Residents can securely sign up and log in to the system.
 
-- ✅ **Account Dashboard**  
-  View account balance, transaction history, and loan status.
+- ✅ **Submit Complaints**  
+  Raise complaints related to:
+  - Water supply  
+  - Electricity  
+  - Maintenance  
+  - Other community services  
 
-- ✅ **Fund Transfer**  
-  Transfer money using **Account Number** or **UPI ID**.
+- ✅ **View Complaint Status**  
+  Track complaints as:
+  - Pending  
+  - In Progress  
+  - Resolved  
 
-- ✅ **Mini Statement**  
-  View the **last 10 transactions** with complete details.
+- ✅ **Update / Cancel Complaints**  
+  Modify or withdraw complaints if required.
 
-- ✅ **Loan Application**  
-  Apply for loans and track approval status in real time.
+- ✅ **Complaint History**  
+  View previously submitted complaints and their resolution details.
 
 ---
 
 ### 👷 Admin Functionalities
-- ✅ **Approve Loan Requests**  
-  Review and approve or reject customer loan applications.
+- ✅ **View All Complaints**  
+  Admin can see complaints submitted by all residents.
 
-- ✅ **Manage Customers**  
-  View, update, and manage customer account details.
+- ✅ **Update Complaint Status**  
+  Change complaint status from:
 
-- ✅ **Generate Reports**  
-  Monthly and annual transaction reports for monitoring and analysis.
-
+ 
 ---
 
 ## ⚙️ Tech Stack
-
-- **Backend:** Spring MVC, Spring ORM (JPA)  
-- **Frontend:** JSP, HTML, CSS  
+- **Backend:** Java Servlets, JSP  
 - **Database:** MySQL  
 - **Server:** Apache Tomcat  
+- **JDBC:** Database connectivity  
 
 ---
 
 ## 📝 Workflow
 
-1. **User Registration / Login**  
-   ➡️ Customers register using KYC details and authenticate via OTP.
+1. **Resident Registration / Login**  
+ ➡️ Residents create an account and log in.
 
-2. **Dashboard Access**  
-   ➡️ Users view account balance, transaction history, and loan details.
+2. **Complaint Submission**  
+ ➡️ Residents submit complaints using a web form (category, description, urgency).
 
-3. **Fund Transfer & Transactions**  
-   ➡️ Secure money transfer and transaction tracking.
+3. **Admin Panel Access**  
+ ➡️ Admin logs in to view and manage all complaints.
 
-4. **Loan Application & Approval**  
-   ➡️ Customers apply for loans → Admin reviews and approves/rejects.
+4. **Complaint Status Updates**  
+ ➡️ Admin updates complaint status to *In Progress* or *Resolved*.
+
+5. **Tracking & Monitoring**  
+ ➡️ Residents check real-time status of complaints.
 
 ---
 
 ## ✅ Expected Outcomes
-- ✔ Fully functional **online banking platform**
-- ✔ Easy money transfer, loan management, and banking services
-- ✔ Improved financial planning and transparency
-- ✔ Admin dashboard for transaction monitoring and fraud detection
+- ✔ Efficient tracking of apartment complaints  
+- ✔ Faster resolution by maintenance teams  
+- ✔ Centralized complaint records for analysis  
+- ✔ User-friendly system for residents and admins  
